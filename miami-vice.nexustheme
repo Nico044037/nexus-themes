@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Miami Vice",
+  "author": "NEXUS Community",
+  "description": "A Miami Vice inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a1819",
+    "panel": "#112527",
+    "surface": "#193134",
+    "accent": "#66e9f5",
+    "accent_secondary": "#378fe6",
+    "text": "#f8fafc",
+    "muted": "#9fbabc",
+    "user_bubble": "#1d4f53",
+    "assistant_bubble": "#1d3739",
+    "border": "#4b787c"
+  }
+}
