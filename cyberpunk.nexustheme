@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Cyberpunk",
+  "author": "NEXUS Community",
+  "description": "A cyberpunk inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#190a14",
+    "panel": "#271120",
+    "surface": "#34192b",
+    "accent": "#f566c5",
+    "accent_secondary": "#e63763",
+    "text": "#f8fafc",
+    "muted": "#bc9fb2",
+    "user_bubble": "#531d41",
+    "assistant_bubble": "#391d30",
+    "border": "#7c4b6c"
+  }
+}
