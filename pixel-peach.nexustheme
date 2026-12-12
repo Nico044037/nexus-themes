@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Pixel Peach",
+  "author": "NEXUS Community",
+  "description": "A Pixel Peach inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#19100a",
+    "panel": "#271a11",
+    "surface": "#342419",
+    "accent": "#f59f66",
+    "accent_secondary": "#e6c637",
+    "text": "#f8fafc",
+    "muted": "#bcaa9f",
+    "user_bubble": "#53331d",
+    "assistant_bubble": "#39291d",
+    "border": "#7c5e4b"
+  }
+}
