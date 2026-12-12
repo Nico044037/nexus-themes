@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Retro Teal",
+  "author": "NEXUS Community",
+  "description": "A Retro Teal inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a1919",
+    "panel": "#112727",
+    "surface": "#193434",
+    "accent": "#66f5f5",
+    "accent_secondary": "#379de6",
+    "text": "#f8fafc",
+    "muted": "#9fbcbc",
+    "user_bubble": "#1d5353",
+    "assistant_bubble": "#1d3939",
+    "border": "#4b7c7c"
+  }
+}
