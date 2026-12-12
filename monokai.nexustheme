@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Monokai",
+  "author": "NEXUS Community",
+  "description": "A Monokai inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#190a12",
+    "panel": "#27111c",
+    "surface": "#341926",
+    "accent": "#f566ad",
+    "accent_secondary": "#e63746",
+    "text": "#f8fafc",
+    "muted": "#bc9fad",
+    "user_bubble": "#531d38",
+    "assistant_bubble": "#391d2b",
+    "border": "#7c4b63"
+  }
+}
