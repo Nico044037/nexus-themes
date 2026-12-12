@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Neon Tokyo",
+  "author": "NEXUS Community",
+  "description": "A Neon Tokyo inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#190a19",
+    "panel": "#271127",
+    "surface": "#341934",
+    "accent": "#f566f5",
+    "accent_secondary": "#e6379d",
+    "text": "#f8fafc",
+    "muted": "#bc9fbc",
+    "user_bubble": "#531d53",
+    "assistant_bubble": "#391d39",
+    "border": "#7c4b7c"
+  }
+}
