@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Magenta Pulse",
+  "author": "NEXUS Community",
+  "description": "A Magenta Pulse inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#190a16",
+    "panel": "#271121",
+    "surface": "#34192d",
+    "accent": "#f566d1",
+    "accent_secondary": "#e63772",
+    "text": "#f8fafc",
+    "muted": "#bc9fb5",
+    "user_bubble": "#531d46",
+    "assistant_bubble": "#391d32",
+    "border": "#7c4b70"
+  }
+}
