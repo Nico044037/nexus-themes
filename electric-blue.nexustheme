@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Electric Blue",
+  "author": "NEXUS Community",
+  "description": "A electric blue inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#0a1119",
+    "panel": "#111a27",
+    "surface": "#192434",
+    "accent": "#66a1f5",
+    "accent_secondary": "#3737e6",
+    "text": "#f8fafc",
+    "muted": "#9fabbc",
+    "user_bubble": "#1d3453",
+    "assistant_bubble": "#1d2939",
+    "border": "#4b5f7c"
+  }
+}
