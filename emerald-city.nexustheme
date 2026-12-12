@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Emerald City",
+  "author": "NEXUS Community",
+  "description": "A emerald city inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#f3f7f4",
+    "panel": "#e6efea",
+    "surface": "#d9e8df",
+    "accent": "#1ba755",
+    "accent_secondary": "#23b8a7",
+    "text": "#18212b",
+    "muted": "#586575",
+    "user_bubble": "#c5e7d3",
+    "assistant_bubble": "#f9fbfa",
+    "border": "#a5c0b0"
+  }
+}
