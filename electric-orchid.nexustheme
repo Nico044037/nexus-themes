@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Electric Orchid",
+  "author": "NEXUS Community",
+  "description": "A Electric Orchid inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#f7f3f7",
+    "panel": "#efe6ef",
+    "surface": "#e8d9e7",
+    "accent": "#a71b9b",
+    "accent_secondary": "#b82366",
+    "text": "#18212b",
+    "muted": "#586575",
+    "user_bubble": "#e7c5e4",
+    "assistant_bubble": "#ffffff",
+    "border": "#c0a5be"
+  }
+}
