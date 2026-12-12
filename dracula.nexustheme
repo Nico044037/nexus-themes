@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Dracula",
+  "author": "NEXUS Community",
+  "description": "A Dracula inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#f5f3f7",
+    "panel": "#ebe6ef",
+    "surface": "#e0d9e8",
+    "accent": "#611ba7",
+    "accent_secondary": "#b323b8",
+    "text": "#18212b",
+    "muted": "#586575",
+    "user_bubble": "#d6c5e7",
+    "assistant_bubble": "#ffffff",
+    "border": "#b3a5c0"
+  }
+}
