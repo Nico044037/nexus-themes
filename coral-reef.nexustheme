@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Coral Reef",
+  "author": "NEXUS Community",
+  "description": "A Coral Reef inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#190d0a",
+    "panel": "#271611",
+    "surface": "#341e19",
+    "accent": "#f58266",
+    "accent_secondary": "#e6a337",
+    "text": "#f8fafc",
+    "muted": "#bca59f",
+    "user_bubble": "#53281d",
+    "assistant_bubble": "#39231d",
+    "border": "#7c554b"
+  }
+}
