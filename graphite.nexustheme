@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Graphite",
+  "author": "NEXUS Community",
+  "description": "A Graphite inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a1219",
+    "panel": "#111c27",
+    "surface": "#192634",
+    "accent": "#66adf5",
+    "accent_secondary": "#3746e6",
+    "text": "#f8fafc",
+    "muted": "#9fadbc",
+    "user_bubble": "#1d3853",
+    "assistant_bubble": "#1d2b39",
+    "border": "#4b637c"
+  }
+}
