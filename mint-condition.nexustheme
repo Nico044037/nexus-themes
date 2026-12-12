@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Mint Condition",
+  "author": "NEXUS Community",
+  "description": "A mint condition inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#0a1913",
+    "panel": "#11271e",
+    "surface": "#193428",
+    "accent": "#66f5b9",
+    "accent_secondary": "#37e6e6",
+    "text": "#f8fafc",
+    "muted": "#9fbcb0",
+    "user_bubble": "#1d533d",
+    "assistant_bubble": "#1d392e",
+    "border": "#4b7c68"
+  }
+}
