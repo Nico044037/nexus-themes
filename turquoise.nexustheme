@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Turquoise",
+  "author": "NEXUS Community",
+  "description": "A Turquoise inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#f3f7f7",
+    "panel": "#e6efef",
+    "surface": "#d9e8e8",
+    "accent": "#1ba7a2",
+    "accent_secondary": "#2378b8",
+    "text": "#18212b",
+    "muted": "#586575",
+    "user_bubble": "#c5e7e6",
+    "assistant_bubble": "#ffffff",
+    "border": "#a5c0bf"
+  }
+}
