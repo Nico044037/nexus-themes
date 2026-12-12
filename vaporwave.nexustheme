@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Vaporwave",
+  "author": "NEXUS Community",
+  "description": "A Vaporwave inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a1719",
+    "panel": "#112327",
+    "surface": "#192f34",
+    "accent": "#66ddf5",
+    "accent_secondary": "#3780e6",
+    "text": "#f8fafc",
+    "muted": "#9fb7bc",
+    "user_bubble": "#1d4a53",
+    "assistant_bubble": "#1d3539",
+    "border": "#4b747c"
+  }
+}
