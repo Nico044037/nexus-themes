@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Sage",
+  "author": "NEXUS Community",
+  "description": "A Sage inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a190d",
+    "panel": "#112715",
+    "surface": "#19341d",
+    "accent": "#66f57e",
+    "accent_secondary": "#37e69d",
+    "text": "#f8fafc",
+    "muted": "#9fbca4",
+    "user_bubble": "#1d5326",
+    "assistant_bubble": "#1d3922",
+    "border": "#4b7c53"
+  }
+}
