@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Digital Lavender",
+  "author": "NEXUS Community",
+  "description": "A Digital Lavender inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#120a19",
+    "panel": "#1c1127",
+    "surface": "#261934",
+    "accent": "#ad66f5",
+    "accent_secondary": "#d837e6",
+    "text": "#f8fafc",
+    "muted": "#ad9fbc",
+    "user_bubble": "#381d53",
+    "assistant_bubble": "#2b1d39",
+    "border": "#634b7c"
+  }
+}
