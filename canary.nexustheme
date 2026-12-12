@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Canary",
+  "author": "NEXUS Community",
+  "description": "A Canary inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#f7f7f3",
+    "panel": "#efefe6",
+    "surface": "#e8e8d9",
+    "accent": "#a7a21b",
+    "accent_secondary": "#78b823",
+    "text": "#18212b",
+    "muted": "#586575",
+    "user_bubble": "#e7e6c5",
+    "assistant_bubble": "#ffffff",
+    "border": "#c0bfa5"
+  }
+}
