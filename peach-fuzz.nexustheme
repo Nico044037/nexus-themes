@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Peach Fuzz",
+  "author": "NEXUS Community",
+  "description": "A Peach Fuzz inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#19110a",
+    "panel": "#271b11",
+    "surface": "#342519",
+    "accent": "#f5a966",
+    "accent_secondary": "#e6d237",
+    "text": "#f8fafc",
+    "muted": "#bcac9f",
+    "user_bubble": "#53361d",
+    "assistant_bubble": "#392a1d",
+    "border": "#7c624b"
+  }
+}
