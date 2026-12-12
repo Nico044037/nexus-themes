@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Slate",
+  "author": "NEXUS Community",
+  "description": "A Slate inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#f3f4f7",
+    "panel": "#e6eaef",
+    "surface": "#d9dfe8",
+    "accent": "#1b55a7",
+    "accent_secondary": "#2b23b8",
+    "text": "#18212b",
+    "muted": "#586575",
+    "user_bubble": "#c5d3e7",
+    "assistant_bubble": "#ffffff",
+    "border": "#a5b0c0"
+  }
+}
