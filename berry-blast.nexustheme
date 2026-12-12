@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Berry Blast",
+  "author": "NEXUS Community",
+  "description": "A Berry Blast inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#190a13",
+    "panel": "#27111e",
+    "surface": "#341928",
+    "accent": "#f566b9",
+    "accent_secondary": "#e63754",
+    "text": "#f8fafc",
+    "muted": "#bc9fb0",
+    "user_bubble": "#531d3d",
+    "assistant_bubble": "#391d2e",
+    "border": "#7c4b68"
+  }
+}
