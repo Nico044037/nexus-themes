@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Golden Dusk",
+  "author": "NEXUS Community",
+  "description": "A Golden Dusk inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#19140a",
+    "panel": "#271f11",
+    "surface": "#342a19",
+    "accent": "#f5c166",
+    "accent_secondary": "#dee637",
+    "text": "#f8fafc",
+    "muted": "#bcb19f",
+    "user_bubble": "#533f1d",
+    "assistant_bubble": "#392f1d",
+    "border": "#7c6a4b"
+  }
+}
