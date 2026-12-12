@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Midnight Violet",
+  "author": "NEXUS",
+  "description": "Deep midnight surfaces with a violet glow.",
+  "colors": {
+    "background": "#100d1c",
+    "panel": "#1b1530",
+    "surface": "#241b3d",
+    "accent": "#c084fc",
+    "accent_secondary": "#7c3aed",
+    "text": "#faf5ff",
+    "muted": "#b7a6ce",
+    "user_bubble": "#302044",
+    "assistant_bubble": "#211a35",
+    "border": "#79649b"
+  }
+}
