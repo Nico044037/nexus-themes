@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Cinnamon",
+  "author": "NEXUS Community",
+  "description": "A Cinnamon inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#19100a",
+    "panel": "#271911",
+    "surface": "#342319",
+    "accent": "#f59a66",
+    "accent_secondary": "#e6c037",
+    "text": "#f8fafc",
+    "muted": "#bca99f",
+    "user_bubble": "#53311d",
+    "assistant_bubble": "#39281d",
+    "border": "#7c5d4b"
+  }
+}
