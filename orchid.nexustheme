@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Orchid",
+  "author": "NEXUS Community",
+  "description": "A Orchid inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#170a19",
+    "panel": "#231127",
+    "surface": "#2f1934",
+    "accent": "#dd66f5",
+    "accent_secondary": "#e637bb",
+    "text": "#f8fafc",
+    "muted": "#b79fbc",
+    "user_bubble": "#4a1d53",
+    "assistant_bubble": "#351d39",
+    "border": "#744b7c"
+  }
+}
