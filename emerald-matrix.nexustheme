@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Emerald Matrix",
+  "author": "NEXUS",
+  "description": "A cool dark theme with bright emerald highlights.",
+  "colors": {
+    "background": "#071712",
+    "panel": "#0d241b",
+    "surface": "#123326",
+    "accent": "#34d399",
+    "accent_secondary": "#059669",
+    "text": "#ecfdf5",
+    "muted": "#8fb7a4",
+    "user_bubble": "#124333",
+    "assistant_bubble": "#102b22",
+    "border": "#477d65"
+  }
+}
