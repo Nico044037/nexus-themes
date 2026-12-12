@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Matrix",
+  "author": "NEXUS Community",
+  "description": "A Matrix inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a190c",
+    "panel": "#112713",
+    "surface": "#19341b",
+    "accent": "#66f572",
+    "accent_secondary": "#37e68f",
+    "text": "#f8fafc",
+    "muted": "#9fbca1",
+    "user_bubble": "#1d5322",
+    "assistant_bubble": "#1d3920",
+    "border": "#4b7c4f"
+  }
+}
