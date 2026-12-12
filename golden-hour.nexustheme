@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Golden Hour",
+  "author": "NEXUS Community",
+  "description": "A golden hour inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#19150a",
+    "panel": "#272011",
+    "surface": "#342c19",
+    "accent": "#f5ca66",
+    "accent_secondary": "#d2e637",
+    "text": "#f8fafc",
+    "muted": "#bcb39f",
+    "user_bubble": "#53431d",
+    "assistant_bubble": "#39311d",
+    "border": "#7c6d4b"
+  }
+}
