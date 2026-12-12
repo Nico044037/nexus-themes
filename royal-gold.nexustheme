@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Royal Gold",
+  "author": "NEXUS Community",
+  "description": "A Royal Gold inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#19160a",
+    "panel": "#272111",
+    "surface": "#342d19",
+    "accent": "#f5d166",
+    "accent_secondary": "#c9e637",
+    "text": "#f8fafc",
+    "muted": "#bcb59f",
+    "user_bubble": "#53461d",
+    "assistant_bubble": "#39321d",
+    "border": "#7c704b"
+  }
+}
