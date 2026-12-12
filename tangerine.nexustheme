@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Tangerine",
+  "author": "NEXUS Community",
+  "description": "A Tangerine inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#19120a",
+    "panel": "#271d11",
+    "surface": "#342719",
+    "accent": "#f5b266",
+    "accent_secondary": "#e6de37",
+    "text": "#f8fafc",
+    "muted": "#bcae9f",
+    "user_bubble": "#533a1d",
+    "assistant_bubble": "#392c1d",
+    "border": "#7c654b"
+  }
+}
