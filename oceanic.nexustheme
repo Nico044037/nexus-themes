@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Oceanic",
+  "author": "NEXUS Community",
+  "description": "A oceanic inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#0a1519",
+    "panel": "#112027",
+    "surface": "#192c34",
+    "accent": "#66caf5",
+    "accent_secondary": "#3769e6",
+    "text": "#f8fafc",
+    "muted": "#9fb3bc",
+    "user_bubble": "#1d4353",
+    "assistant_bubble": "#1d3139",
+    "border": "#4b6d7c"
+  }
+}
