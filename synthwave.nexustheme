@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Synthwave",
+  "author": "NEXUS Community",
+  "description": "A Synthwave inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#130a19",
+    "panel": "#1e1127",
+    "surface": "#281934",
+    "accent": "#b966f5",
+    "accent_secondary": "#e637e6",
+    "text": "#f8fafc",
+    "muted": "#b09fbc",
+    "user_bubble": "#3d1d53",
+    "assistant_bubble": "#2e1d39",
+    "border": "#684b7c"
+  }
+}
