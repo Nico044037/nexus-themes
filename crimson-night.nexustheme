@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Crimson Night",
+  "author": "NEXUS Community",
+  "description": "A crimson night inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#190a0d",
+    "panel": "#271115",
+    "surface": "#34191d",
+    "accent": "#f5667e",
+    "accent_secondary": "#e66337",
+    "text": "#f8fafc",
+    "muted": "#bc9fa4",
+    "user_bubble": "#531d26",
+    "assistant_bubble": "#391d22",
+    "border": "#7c4b53"
+  }
+}
