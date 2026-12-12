@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Bamboo",
+  "author": "NEXUS Community",
+  "description": "A Bamboo inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#11190a",
+    "panel": "#1a2711",
+    "surface": "#243419",
+    "accent": "#a1f566",
+    "accent_secondary": "#37e637",
+    "text": "#f8fafc",
+    "muted": "#abbc9f",
+    "user_bubble": "#34531d",
+    "assistant_bubble": "#29391d",
+    "border": "#5f7c4b"
+  }
+}
