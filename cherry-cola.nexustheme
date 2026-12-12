@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Cherry Cola",
+  "author": "NEXUS Community",
+  "description": "A Cherry Cola inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#190a0f",
+    "panel": "#271118",
+    "surface": "#341922",
+    "accent": "#f56695",
+    "accent_secondary": "#e64637",
+    "text": "#f8fafc",
+    "muted": "#bc9fa9",
+    "user_bubble": "#531d2f",
+    "assistant_bubble": "#391d27",
+    "border": "#7c4b5b"
+  }
+}
