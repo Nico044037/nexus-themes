@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Stardust",
+  "author": "NEXUS Community",
+  "description": "A Stardust inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0d0a19",
+    "panel": "#151127",
+    "surface": "#1d1934",
+    "accent": "#7e66f5",
+    "accent_secondary": "#9d37e6",
+    "text": "#f8fafc",
+    "muted": "#a49fbc",
+    "user_bubble": "#261d53",
+    "assistant_bubble": "#221d39",
+    "border": "#534b7c"
+  }
+}
