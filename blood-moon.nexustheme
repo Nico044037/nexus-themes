@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Blood Moon",
+  "author": "NEXUS Community",
+  "description": "A Blood Moon inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#f7f3f3",
+    "panel": "#efe6e7",
+    "surface": "#e8d9db",
+    "accent": "#a71b32",
+    "accent_secondary": "#b85023",
+    "text": "#18212b",
+    "muted": "#586575",
+    "user_bubble": "#e7c5cb",
+    "assistant_bubble": "#ffffff",
+    "border": "#c0a5a9"
+  }
+}
