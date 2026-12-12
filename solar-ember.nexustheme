@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Solar Ember",
+  "author": "NEXUS",
+  "description": "Warm charcoal surfaces with amber and orange accents.",
+  "colors": {
+    "background": "#1a100c",
+    "panel": "#2a1a14",
+    "surface": "#382219",
+    "accent": "#fb923c",
+    "accent_secondary": "#ea580c",
+    "text": "#fff7ed",
+    "muted": "#c5a18b",
+    "user_bubble": "#4a2819",
+    "assistant_bubble": "#302018",
+    "border": "#8c6046"
+  }
+}
