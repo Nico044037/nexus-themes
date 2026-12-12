@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Espresso",
+  "author": "NEXUS Community",
+  "description": "A Espresso inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#190f0a",
+    "panel": "#271811",
+    "surface": "#342219",
+    "accent": "#f59566",
+    "accent_secondary": "#e6bb37",
+    "text": "#f8fafc",
+    "muted": "#bca99f",
+    "user_bubble": "#532f1d",
+    "assistant_bubble": "#39271d",
+    "border": "#7c5b4b"
+  }
+}
