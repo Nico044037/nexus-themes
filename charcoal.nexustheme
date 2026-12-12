@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Charcoal",
+  "author": "NEXUS Community",
+  "description": "A Charcoal inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a0e19",
+    "panel": "#111727",
+    "surface": "#192034",
+    "accent": "#6689f5",
+    "accent_secondary": "#5437e6",
+    "text": "#f8fafc",
+    "muted": "#9fa6bc",
+    "user_bubble": "#1d2b53",
+    "assistant_bubble": "#1d2439",
+    "border": "#4b577c"
+  }
+}
