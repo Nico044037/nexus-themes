@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Galaxy",
+  "author": "NEXUS Community",
+  "description": "A Galaxy inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0f0a19",
+    "panel": "#181127",
+    "surface": "#221934",
+    "accent": "#9566f5",
+    "accent_secondary": "#bb37e6",
+    "text": "#f8fafc",
+    "muted": "#a99fbc",
+    "user_bubble": "#2f1d53",
+    "assistant_bubble": "#271d39",
+    "border": "#5b4b7c"
+  }
+}
