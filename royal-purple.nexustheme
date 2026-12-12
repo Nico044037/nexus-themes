@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Royal Purple",
+  "author": "NEXUS Community",
+  "description": "A royal purple inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#f4f3f7",
+    "panel": "#e8e6ef",
+    "surface": "#ddd9e8",
+    "accent": "#3e1ba7",
+    "accent_secondary": "#8e23b8",
+    "text": "#18212b",
+    "muted": "#586575",
+    "user_bubble": "#cec5e7",
+    "assistant_bubble": "#f9f9fb",
+    "border": "#aca5c0"
+  }
+}
