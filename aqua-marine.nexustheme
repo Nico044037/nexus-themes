@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Aqua Marine",
+  "author": "NEXUS Community",
+  "description": "A Aqua Marine inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a1916",
+    "panel": "#112721",
+    "surface": "#19342d",
+    "accent": "#66f5d1",
+    "accent_secondary": "#37c9e6",
+    "text": "#f8fafc",
+    "muted": "#9fbcb5",
+    "user_bubble": "#1d5346",
+    "assistant_bubble": "#1d3932",
+    "border": "#4b7c70"
+  }
+}
