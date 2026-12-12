@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Lagoon",
+  "author": "NEXUS Community",
+  "description": "A Lagoon inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a1918",
+    "panel": "#112725",
+    "surface": "#193431",
+    "accent": "#66f5e9",
+    "accent_secondary": "#37ace6",
+    "text": "#f8fafc",
+    "muted": "#9fbcba",
+    "user_bubble": "#1d534f",
+    "assistant_bubble": "#1d3937",
+    "border": "#4b7c78"
+  }
+}
