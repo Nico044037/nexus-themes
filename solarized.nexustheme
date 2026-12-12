@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Solarized",
+  "author": "NEXUS Community",
+  "description": "A Solarized inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a1619",
+    "panel": "#112127",
+    "surface": "#192d34",
+    "accent": "#66d1f5",
+    "accent_secondary": "#3772e6",
+    "text": "#f8fafc",
+    "muted": "#9fb5bc",
+    "user_bubble": "#1d4653",
+    "assistant_bubble": "#1d3239",
+    "border": "#4b707c"
+  }
+}
