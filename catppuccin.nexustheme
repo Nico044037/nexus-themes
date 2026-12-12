@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Catppuccin",
+  "author": "NEXUS Community",
+  "description": "A Catppuccin inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#110a19",
+    "panel": "#1a1127",
+    "surface": "#241934",
+    "accent": "#a166f5",
+    "accent_secondary": "#c937e6",
+    "text": "#f8fafc",
+    "muted": "#ab9fbc",
+    "user_bubble": "#341d53",
+    "assistant_bubble": "#291d39",
+    "border": "#5f4b7c"
+  }
+}
