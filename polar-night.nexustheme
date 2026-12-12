@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Polar Night",
+  "author": "NEXUS Community",
+  "description": "A Polar Night inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a0f19",
+    "panel": "#111827",
+    "surface": "#192234",
+    "accent": "#6695f5",
+    "accent_secondary": "#4637e6",
+    "text": "#f8fafc",
+    "muted": "#9fa9bc",
+    "user_bubble": "#1d2f53",
+    "assistant_bubble": "#1d2739",
+    "border": "#4b5b7c"
+  }
+}
