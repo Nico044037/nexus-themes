@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Acid Green",
+  "author": "NEXUS Community",
+  "description": "A acid green inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#13190a",
+    "panel": "#1e2711",
+    "surface": "#283419",
+    "accent": "#b9f566",
+    "accent_secondary": "#54e637",
+    "text": "#f8fafc",
+    "muted": "#b0bc9f",
+    "user_bubble": "#3d531d",
+    "assistant_bubble": "#2e391d",
+    "border": "#687c4b"
+  }
+}
