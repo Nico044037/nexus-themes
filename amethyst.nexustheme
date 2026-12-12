@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Amethyst",
+  "author": "NEXUS Community",
+  "description": "A amethyst inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#140a19",
+    "panel": "#201127",
+    "surface": "#2b1934",
+    "accent": "#c566f5",
+    "accent_secondary": "#e637d8",
+    "text": "#f8fafc",
+    "muted": "#b29fbc",
+    "user_bubble": "#411d53",
+    "assistant_bubble": "#301d39",
+    "border": "#6c4b7c"
+  }
+}
