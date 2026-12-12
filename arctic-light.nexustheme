@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Arctic Light",
+  "author": "NEXUS",
+  "description": "A clean light interface with crisp blue accents.",
+  "colors": {
+    "background": "#eaf1f8",
+    "panel": "#ffffff",
+    "surface": "#f3f7fb",
+    "accent": "#0284c7",
+    "accent_secondary": "#2563eb",
+    "text": "#142235",
+    "muted": "#61758b",
+    "user_bubble": "#d8efff",
+    "assistant_bubble": "#ffffff",
+    "border": "#b9c9d9"
+  }
+}
