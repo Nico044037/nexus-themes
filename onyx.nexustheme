@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Onyx",
+  "author": "NEXUS Community",
+  "description": "A Onyx inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0a0c19",
+    "panel": "#111327",
+    "surface": "#191b34",
+    "accent": "#6672f5",
+    "accent_secondary": "#7237e6",
+    "text": "#f8fafc",
+    "muted": "#9fa1bc",
+    "user_bubble": "#1d2253",
+    "assistant_bubble": "#1d2039",
+    "border": "#4b4f7c"
+  }
+}
