@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Plum Noir",
+  "author": "NEXUS Community",
+  "description": "A Plum Noir inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#160a19",
+    "panel": "#211127",
+    "surface": "#2d1934",
+    "accent": "#d166f5",
+    "accent_secondary": "#e637c9",
+    "text": "#f8fafc",
+    "muted": "#b59fbc",
+    "user_bubble": "#461d53",
+    "assistant_bubble": "#321d39",
+    "border": "#704b7c"
+  }
+}
