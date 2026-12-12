@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Matcha",
+  "author": "NEXUS Community",
+  "description": "A Matcha inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#0e190a",
+    "panel": "#172711",
+    "surface": "#203419",
+    "accent": "#89f566",
+    "accent_secondary": "#37e654",
+    "text": "#f8fafc",
+    "muted": "#a6bc9f",
+    "user_bubble": "#2b531d",
+    "assistant_bubble": "#24391d",
+    "border": "#577c4b"
+  }
+}
