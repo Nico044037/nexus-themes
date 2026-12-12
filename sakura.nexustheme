@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Sakura",
+  "author": "NEXUS Community",
+  "description": "A sakura inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#f7f3f4",
+    "panel": "#efe6e8",
+    "surface": "#e8d9dd",
+    "accent": "#a71b3e",
+    "accent_secondary": "#b84323",
+    "text": "#18212b",
+    "muted": "#586575",
+    "user_bubble": "#e7c5ce",
+    "assistant_bubble": "#fbf9f9",
+    "border": "#c0a5ac"
+  }
+}
