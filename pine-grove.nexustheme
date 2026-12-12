@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Pine Grove",
+  "author": "NEXUS Community",
+  "description": "A pine grove inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#0a1912",
+    "panel": "#11271c",
+    "surface": "#193426",
+    "accent": "#66f5ad",
+    "accent_secondary": "#37e6d8",
+    "text": "#f8fafc",
+    "muted": "#9fbcad",
+    "user_bubble": "#1d5338",
+    "assistant_bubble": "#1d392b",
+    "border": "#4b7c63"
+  }
+}
