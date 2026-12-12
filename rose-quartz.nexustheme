@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Rose Quartz",
+  "author": "NEXUS Community",
+  "description": "A rose quartz inspired NEXUS palette with carefully balanced surfaces and accent colors.",
+  "colors": {
+    "background": "#190a11",
+    "panel": "#27111a",
+    "surface": "#341924",
+    "accent": "#f566a1",
+    "accent_secondary": "#e63737",
+    "text": "#f8fafc",
+    "muted": "#bc9fab",
+    "user_bubble": "#531d34",
+    "assistant_bubble": "#391d29",
+    "border": "#7c4b5f"
+  }
+}
