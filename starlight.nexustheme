@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Starlight",
+  "author": "NEXUS Community",
+  "description": "A Starlight inspired NEXUS palette with balanced surfaces and accents.",
+  "colors": {
+    "background": "#19160a",
+    "panel": "#272211",
+    "surface": "#342e19",
+    "accent": "#f5d866",
+    "accent_secondary": "#c0e637",
+    "text": "#f8fafc",
+    "muted": "#bcb69f",
+    "user_bubble": "#53481d",
+    "assistant_bubble": "#39341d",
+    "border": "#7c724b"
+  }
+}
